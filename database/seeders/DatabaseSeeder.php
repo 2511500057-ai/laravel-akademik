@@ -18,7 +18,8 @@ class DatabaseSeeder extends Seeder
         $this->call([
             JurusanSeeder::class,
             MahasiswaSeeder::class,
-            ]);
+            UserSeeder::class,
+        ]);
 
         User::factory()->create([
             'name' => 'Test User',
