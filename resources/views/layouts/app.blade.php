@@ -12,6 +12,9 @@
         <div class="container">
             <a class="navbar-brand" href="{{ route('mahasiswa.index') }}">Student Management</a>
             <div class="navbar-nav">
+                <a class="nav-link" href="{{ route('mahasiswa.index') }}">Data Mahasiswa</a>
+                <a class="nav-link" href="{{ route('mahasiswa.create') }}">Tambah</a>
+            </div>
                 @auth
                 <div class="navbar-nav ms-auto align-items-center">
                     <span class="navbar-text me-3">{{ auth()->user()->name }}</span>
@@ -21,11 +24,8 @@
                         </form>
                     </div>
                 @endauth
-                <a class="nav-link" href="{{ route('mahasiswa.index') }}">Data Mahasiswa</a>
-                <a class="nav-link" href="{{ route('mahasiswa.create') }}">Tambah</a>
             </div>
-        </div>
-    </nav>
+        </nav>
 
     <main class="container">
         @yield('content')
